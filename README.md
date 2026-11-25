@@ -1,6 +1,8 @@
 联系qq：172866511
 # 🎬 实时中文字幕 - Edge 扩展
 
+[![Clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/-edge-subtitle-plugin-Edge-.json)](https://github.com/zou172866/repo-traffic-archive)
+
 为 **网页 HTML5 视频** 添加实时中文字幕。基于本地 faster-whisper 服务捕获视频音频流进行 GPU 语音识别。
 
 基于 [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) 项目思路开发。
